@@ -4,7 +4,7 @@
   "description": "CLI para instalar a pasta .agent",
   "type": "module",
   "bin": {
-    "agent-kit": "./bin/cli.js"
+    "agent-kit": "bin/cli.js"
   },
   "files": [
     ".agent",
