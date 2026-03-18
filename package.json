@@ -1,0 +1,16 @@
+{
+  "name": "@dilson-recalcatti/agent-kit",
+  "version": "1.0.0",
+  "description": "CLI para instalar a pasta .agent",
+  "type": "module",
+  "bin": {
+    "agent-kit": "./bin/cli.js"
+  },
+  "files": [
+    ".agent",
+    "bin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
